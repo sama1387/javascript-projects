@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CATALOG>
+    <CD id="1">
+        <TITLE>کلیدر</TITLE>
+        <ARTIST>محمود دولت‌آبادی</ARTIST>
+        <YEAR>1978</YEAR>
+    </CD>
+    <CD id="2">
+        <TITLE>بوف کور</TITLE>
+        <ARTIST>صادق هدایت</ARTIST>
+        <YEAR>1937</YEAR>
+    </CD>
+    <CD id="3">
+        <TITLE>سووشون</TITLE>
+        <ARTIST>سیمین دانشور</ARTIST>
+        <YEAR>1969</YEAR>
+    </CD>
+</CATALOG>

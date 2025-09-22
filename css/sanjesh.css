@@ -1,0 +1,20 @@
+.p-con{
+    width: 80%;
+    background-color: rgb(165, 165, 165);
+    text-align: center;
+    padding: 20px 0;
+}
+
+.my-input{
+    width: 80%;
+    height: 100px;
+}
+
+.start{
+
+}
+
+
+.time{
+    font-size: 26px;
+}

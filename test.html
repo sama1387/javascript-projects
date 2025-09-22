@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Fetch Example</title>
+</head>
+<body>
+  <h1>لیست کاربران</h1>
+  <ul id="user-list"></ul>
+
+  <script>
+    // آدرس API تستی
+    const apiUrl = "https://jsonplaceholder.typicode.com/users";
+
+    // درخواست به API
+    fetch(apiUrl)
+      .then(response => response.json()) // تبدیل به JSON
+      .then(data => {
+        const list = document.getElementById("user-list");
+        
+        // نمایش داده‌ها
+        data.forEach(user => {
+          const li = document.createElement("li");
+          li.textContent = `${user.name} - ${user.email} - ${user.address.street}`;
+          list.appendChild(li);
+        });
+      })
+      .catch(error => {
+        console.error("خطا در گرفتن داده‌ها:", error);
+      });
+  </script>
+</body>
+</html>

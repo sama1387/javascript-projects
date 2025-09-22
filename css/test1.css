@@ -1,0 +1,23 @@
+.a1{
+    color: brown;
+}
+.a2{
+    border: 10px solid rgb(26, 129, 218);
+}
+.a3{
+    background-color: rgb(46, 124, 98);
+}
+#click{
+    width: 20%;
+    height: 50px;
+}
+#unclick{
+    width: 20%;
+    height: 50px;
+
+}
+
+.start{
+    width: 100px;
+    height: 50px;
+}
